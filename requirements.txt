@@ -1,0 +1,15 @@
+av2==0.2.1
+einops
+# numba/llvmlite pinned to a compatible pair (numba is required by nuscenes-devkit)
+llvmlite==0.39.1
+numba==0.56.4
+nuscenes-devkit
+prettytable
+# torch 1.9 (TensorBoard logger), mmcv and mmdet3d use distutils.version, which
+# setuptools>=59.6 no longer exposes
+setuptools==59.5.0
+# the codebase uses the shapely 1.x API
+shapely<2.0
+tensorboard
+# mmcv 1.x config serialization is incompatible with yapf >= 0.40
+yapf<0.40
